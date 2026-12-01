@@ -28,7 +28,11 @@ SubscriptBlockProps) {
   return (
     <div
       {...props}
-      className={cn('text-xs', className)}
+      className={cn(
+        // inherits the weight and color of the entry above it, so an entry reads as one block
+        'text-xs text-pretty',
+        className,
+      )}
     >
       {children}
     </div>
