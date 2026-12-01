@@ -90,7 +90,7 @@ function NavLink({
       {...props}
       className={clsx(
         'inline-block rounded-md px-4 py-2 text-sm font-semibold underline',
-        'text-stone-600 hover:text-stone-400 dark:text-stone-300 dark:hover:text-stone-100',
+        'text-stone-600 hover:text-stone-800 dark:text-stone-300 dark:hover:text-stone-100',
         {
           'bg-stone-200 dark:bg-stone-800': isSelected,
         },

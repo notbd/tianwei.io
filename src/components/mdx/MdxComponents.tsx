@@ -52,7 +52,7 @@ const markdownElements = {
   h5: ({ className, ...props }: ComponentProps<'h5'>) => (
     <h5
       className={cn(
-        'mt-8 scroll-m-20 text-[1.0625rem] font-semibold leading-6.5 tracking-tight',
+        'mt-8 scroll-m-20 text-base font-semibold tracking-tight',
         className,
       )}
       {...props}
@@ -97,7 +97,7 @@ const markdownElements = {
   ul: ({ className, ...props }: ComponentProps<'ul'>) => (
     <ul
       className={cn(
-        'nested-list-marker my-5 ml-4 list-disc marker:text-teal-600 dark:marker:text-teal-700',
+        'nested-list-marker my-5 ml-4 list-disc marker:text-teal-700 dark:marker:text-teal-600',
         className,
       )}
       {...props}
@@ -139,7 +139,7 @@ const markdownElements = {
     <div className="my-6 w-full overflow-x-auto rounded-lg border border-stone-200 drop-shadow-sm dark:border-stone-800">
       <table
         className={cn(
-          'w-full border-collapse bg-white dark:bg-stone-950',
+          'w-full border-collapse bg-white dark:bg-stone-900',
           className,
         )}
         {...props}
@@ -149,7 +149,7 @@ const markdownElements = {
   tr: ({ className, ...props }: ComponentProps<'tr'>) => (
     <tr
       className={cn(
-        'm-0 p-0 even:bg-stone-50 dark:even:bg-stone-900',
+        'm-0 p-0 even:bg-stone-50 dark:even:bg-stone-950',
         className,
       )}
       {...props}
@@ -180,7 +180,7 @@ const markdownElements = {
     <div data-code-block className="group/code relative">
       <pre
         className={cn(
-          'overflow-x-auto rounded-lg border border-stone-300/30 py-4 drop-shadow-sm dark:border-stone-500/20',
+          'overflow-x-auto rounded-lg border border-stone-200 py-4 drop-shadow-sm dark:border-stone-800',
           className,
         )}
         {...props}

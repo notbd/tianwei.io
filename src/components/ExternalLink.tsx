@@ -19,7 +19,7 @@ export function ExternalLink({
       target="_blank"
       rel="noopener noreferrer"
       className={cn(
-        'text-stone-600 hover:text-stone-400 dark:text-stone-300 dark:hover:text-stone-100',
+        'text-stone-600 hover:text-stone-800 dark:text-stone-300 dark:hover:text-stone-100',
         // color only: transition-colors would also fade the focus ring in
         'transition-[color] duration-200',
         'underline',

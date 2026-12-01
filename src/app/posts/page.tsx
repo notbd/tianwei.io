@@ -26,7 +26,7 @@ export default async function PostsPage() {
               <Link
                 key={category}
                 href={categoryPath(category)}
-                className="rounded-md border border-stone-200 px-3 py-0.5 text-sm text-stone-600 hover:border-teal-600 hover:text-teal-700 dark:border-stone-800 dark:text-stone-400 dark:hover:border-teal-600 dark:hover:text-teal-500 transition-colors"
+                className="rounded-md border border-stone-200 px-3 py-0.5 text-sm text-stone-600 hover:border-teal-700 hover:text-teal-700 dark:border-stone-800 dark:text-stone-400 dark:hover:border-teal-600 dark:hover:text-teal-600 transition-colors"
               >
                 {categoryLabel(category)}
               </Link>

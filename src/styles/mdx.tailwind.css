@@ -45,9 +45,11 @@ pre [data-line] {
   color: var(--shiki-dark);
 }
 
+/* the site's stone surface, not the theme's neutral #121212, so code sits in
+ * the same warm gray as the page; the copy button matches it */
 .dark [data-rehype-pretty-code-figure] pre,
 .dark [data-rehype-pretty-code-figure] code {
-  background-color: var(--shiki-dark-bg);
+  background-color: var(--color-stone-900);
 }
 
 /* Character highlighting: a light wash, so the highlighted tokens keep

@@ -75,7 +75,7 @@ export function ColorModeToggle({
       onClick={toggleTheme}
       className={clsx(
         'border-stone-200 text-stone-600 dark:border-stone-800 dark:text-stone-400',
-        'transition-[color] duration-200 hover:text-stone-400 dark:hover:text-stone-100',
+        'transition-[color] duration-200 hover:text-stone-800 dark:hover:text-stone-100',
         'size-7 rounded-md border text-center',
         'cursor-pointer',
         className,
