@@ -139,6 +139,17 @@ export default function Home() {
               </SubscriptBlock>
             </li>
 
+            {/* skiman */}
+            <li className="pb-3">
+              <ExternalLink href="https://github.com/notbd/skiman">
+                skiman
+              </ExternalLink>
+
+              <SubscriptBlock>
+                Rust CLI that manages agent skills and instruction files
+              </SubscriptBlock>
+            </li>
+
             {/* SimpleHaptics */}
             <li className="pb-3">
               <ExternalLink href="https://github.com/notbd/SimpleHaptics">
