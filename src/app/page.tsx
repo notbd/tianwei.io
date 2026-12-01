@@ -27,7 +27,7 @@ export default function Home() {
       {/* Name */}
       <HomeSection id="name" className="flex flex-row" aria-hidden>
         {/* md: first name */}
-        <HomeSectionHeader className="hidden font-semibold md:block">
+        <HomeSectionHeader className="hidden font-semibold md:block dark:text-stone-200">
           Tianwei
         </HomeSectionHeader>
 
@@ -37,7 +37,7 @@ export default function Home() {
         </HomeSectionBody>
 
         {/* below md: full name */}
-        <HomeSectionBody className="pl-0 font-semibold text-zinc-500 md:hidden dark:text-zinc-200">
+        <HomeSectionBody className="pl-0 font-semibold text-stone-500 md:hidden dark:text-stone-200">
           Tianwei
           <span className="font-bold text-teal-700">
             {' Zhang'}
@@ -130,7 +130,7 @@ export default function Home() {
                 ikalendar2
               </ExternalLink>
               {/* the App Store version, bumped by hand on each release */}
-              <span className="pl-2 text-sm font-normal text-zinc-500 dark:text-zinc-400">
+              <span className="pl-2 text-sm font-normal text-stone-500 dark:text-stone-400">
                 v2.4.0
               </span>
 
@@ -234,7 +234,7 @@ function HomeSectionHeader({
     <h2
       {...props}
       className={cn(
-        'text-zinc-500 md:w-32 md:text-right dark:text-zinc-200',
+        'text-stone-500 md:w-32 md:text-right dark:text-stone-400',
         className,
       )}
     >
