@@ -25,7 +25,7 @@ const markdownElements = {
     <h2
       className={cn(
         'mt-10 scroll-m-20 pb-1 text-2xl font-semibold tracking-tight text-balance',
-        'border-b border-zinc-200 dark:border-zinc-800',
+        'border-b border-stone-200 dark:border-stone-800',
         className,
       )}
       {...props}
@@ -61,7 +61,7 @@ const markdownElements = {
   h6: ({ className, ...props }: ComponentProps<'h6'>) => (
     <h6
       className={cn(
-        'mt-8 scroll-m-20 text-base font-semibold tracking-tight text-zinc-500 dark:text-zinc-400',
+        'mt-8 scroll-m-20 text-base font-semibold tracking-tight text-stone-500 dark:text-stone-400',
         className,
       )}
       {...props}
@@ -121,7 +121,7 @@ const markdownElements = {
   blockquote: ({ className, ...props }: ComponentProps<'blockquote'>) => (
     <blockquote
       className={cn(
-        'mt-6 border-l-2 border-zinc-300 pl-6 text-zinc-600 dark:border-zinc-700 dark:text-zinc-400',
+        'mt-6 border-l-2 border-stone-300 pl-6 text-stone-600 dark:border-stone-700 dark:text-stone-400',
         className,
       )}
       {...props}
@@ -133,13 +133,13 @@ const markdownElements = {
     <img className={cn('rounded-md', className)} alt={alt} {...props} />
   ),
   hr: (props: ComponentProps<'hr'>) => (
-    <hr className="my-4 border-zinc-200 md:my-8 dark:border-zinc-800" {...props} />
+    <hr className="my-4 border-stone-200 md:my-8 dark:border-stone-800" {...props} />
   ),
   table: ({ className, ...props }: ComponentProps<'table'>) => (
-    <div className="my-6 w-full overflow-x-auto rounded-lg border border-zinc-200 drop-shadow-sm dark:border-zinc-800">
+    <div className="my-6 w-full overflow-x-auto rounded-lg border border-stone-200 drop-shadow-sm dark:border-stone-800">
       <table
         className={cn(
-          'w-full border-collapse bg-white dark:bg-zinc-950',
+          'w-full border-collapse bg-white dark:bg-stone-950',
           className,
         )}
         {...props}
@@ -149,7 +149,7 @@ const markdownElements = {
   tr: ({ className, ...props }: ComponentProps<'tr'>) => (
     <tr
       className={cn(
-        'm-0 p-0 even:bg-zinc-50 dark:even:bg-zinc-900',
+        'm-0 p-0 even:bg-stone-50 dark:even:bg-stone-900',
         className,
       )}
       {...props}
@@ -158,7 +158,7 @@ const markdownElements = {
   th: ({ className, ...props }: ComponentProps<'th'>) => (
     <th
       className={cn(
-        'border-b border-r border-zinc-200 px-4 py-2 text-left font-bold last:border-r-0 dark:border-zinc-800 [[align=center]]:text-center [[align=right]]:text-right',
+        'border-b border-r border-stone-200 px-4 py-2 text-left font-bold last:border-r-0 dark:border-stone-800 [[align=center]]:text-center [[align=right]]:text-right',
         className,
       )}
       {...props}
@@ -167,7 +167,7 @@ const markdownElements = {
   td: ({ className, ...props }: ComponentProps<'td'>) => (
     <td
       className={cn(
-        'border-r border-t border-zinc-200 px-4 py-2 text-left last:border-r-0 dark:border-zinc-800 [[align=center]]:text-center [[align=right]]:text-right',
+        'border-r border-t border-stone-200 px-4 py-2 text-left last:border-r-0 dark:border-stone-800 [[align=center]]:text-center [[align=right]]:text-right',
         className,
       )}
       {...props}
@@ -180,7 +180,7 @@ const markdownElements = {
     <div data-code-block className="group/code relative">
       <pre
         className={cn(
-          'overflow-x-auto rounded-lg border border-zinc-300/30 py-4 drop-shadow-sm dark:border-zinc-500/20',
+          'overflow-x-auto rounded-lg border border-stone-300/30 py-4 drop-shadow-sm dark:border-stone-500/20',
           className,
         )}
         {...props}

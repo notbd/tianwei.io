@@ -113,7 +113,7 @@ function FooterSegment({
   return (
     <p
       {...props}
-      className={cn('text-sm text-zinc-500 dark:text-zinc-400', className)}
+      className={cn('text-sm text-stone-500 dark:text-stone-400', className)}
     >
       {children}
     </p>

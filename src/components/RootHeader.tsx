@@ -90,9 +90,9 @@ function NavLink({
       {...props}
       className={clsx(
         'inline-block rounded-md px-4 py-2 text-sm font-semibold underline',
-        'text-zinc-600 hover:text-zinc-400 dark:text-zinc-300 dark:hover:text-zinc-100',
+        'text-stone-600 hover:text-stone-400 dark:text-stone-300 dark:hover:text-stone-100',
         {
-          'bg-zinc-200 dark:bg-zinc-800': isSelected,
+          'bg-stone-200 dark:bg-stone-800': isSelected,
         },
         'transition-[color] duration-200', // only text color transition, not bg color
         className,

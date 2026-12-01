@@ -51,23 +51,23 @@ pre [data-line] {
 }
 
 /* Character highlighting: a light wash, so the highlighted tokens keep
- * their contrast (zinc-200 / zinc-800) */
+ * their contrast (stone-200 / stone-800) */
 [data-highlighted-chars] {
   @apply rounded bg-transparent;
-  box-shadow: 0 0 0 0.2rem var(--color-zinc-200);
+  box-shadow: 0 0 0 0.2rem var(--color-stone-200);
 }
 
 mark[data-highlighted-chars] span {
   @apply rounded;
-  background-color: var(--color-zinc-200);
+  background-color: var(--color-stone-200);
 }
 
 .dark [data-highlighted-chars] {
-  box-shadow: 0 0 0 0.2rem var(--color-zinc-800);
+  box-shadow: 0 0 0 0.2rem var(--color-stone-800);
 }
 
 .dark mark[data-highlighted-chars] span {
-  background-color: var(--color-zinc-800);
+  background-color: var(--color-stone-800);
 }
 
 /* Line numbers */
@@ -83,12 +83,12 @@ pre code[data-line-numbers] > [data-line]::before {
   width: 1rem;
   margin-right: 2rem;
   text-align: right;
-  @apply text-zinc-300;
+  @apply text-stone-300;
 }
 
 /* (`dark:` cannot follow a pseudo-element, hence the explicit selector) */
 .dark pre code[data-line-numbers] > [data-line]::before {
-  @apply text-zinc-700;
+  @apply text-stone-700;
 }
 
 code[data-line-numbers-max-digits='2'] > [data-line]::before {
@@ -123,11 +123,11 @@ code[data-line-numbers-max-digits='3'] > [data-line]::before {
 
 .mdx .anchor::after {
   content: '#' / '';
-  @apply ml-2 font-normal text-zinc-400 opacity-0 transition-opacity duration-200;
+  @apply ml-2 font-normal text-stone-400 opacity-0 transition-opacity duration-200;
 }
 
 .dark .mdx .anchor::after {
-  @apply text-zinc-600;
+  @apply text-stone-600;
 }
 
 .mdx .anchor:hover::after,
@@ -137,5 +137,5 @@ code[data-line-numbers-max-digits='3'] > [data-line]::before {
 
 /* GFM footnotes: set apart from the post body */
 .mdx .footnotes {
-  @apply mt-12 border-t border-zinc-200 pt-4 text-sm text-zinc-600 dark:border-zinc-800 dark:text-zinc-400;
+  @apply mt-12 border-t border-stone-200 pt-4 text-sm text-stone-600 dark:border-stone-800 dark:text-stone-400;
 }

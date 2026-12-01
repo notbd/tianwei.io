@@ -47,8 +47,8 @@ export function CopyCodeButton({ className, ...props }: ComponentProps<'button'>
       aria-label={copied ? 'Copied' : 'Copy code'}
       className={clsx(
         'grid size-7 cursor-pointer place-items-center rounded-md border',
-        'border-zinc-200 bg-white text-zinc-500 hover:text-zinc-800',
-        'dark:border-zinc-800 dark:bg-zinc-950 dark:text-zinc-400 dark:hover:text-zinc-100',
+        'border-stone-200 bg-white text-stone-500 hover:text-stone-800',
+        'dark:border-stone-800 dark:bg-stone-950 dark:text-stone-400 dark:hover:text-stone-100',
         'transition-[color,opacity] duration-200',
         className,
       )}

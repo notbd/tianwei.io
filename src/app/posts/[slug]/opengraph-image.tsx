@@ -45,8 +45,8 @@ export default async function OpengraphImage({ params }: ImageProps) {
           flexDirection: 'column',
           justifyContent: 'space-between',
           padding: 72,
-          backgroundColor: '#09090b', // zinc-950
-          color: '#fafafa', // zinc-50
+          backgroundColor: '#0c0a09', // stone-950
+          color: '#fafaf9', // stone-50
           fontFamily: 'sans-serif',
         }}
       >
@@ -59,7 +59,7 @@ export default async function OpengraphImage({ params }: ImageProps) {
               backgroundColor: '#0f766e', // teal-700
             }}
           />
-          <div style={{ fontSize: 32, color: '#a1a1aa' }}>{site.domain}</div>
+          <div style={{ fontSize: 32, color: '#a6a09b' /* stone-400 */ }}>{site.domain}</div>
         </div>
 
         <div style={{ display: 'flex', flexDirection: 'column', gap: 24 }}>
@@ -76,7 +76,7 @@ export default async function OpengraphImage({ params }: ImageProps) {
             {title}
           </div>
           {description !== '' && (
-            <div style={{ fontSize: 30, color: '#a1a1aa', lineHeight: 1.4 }}>
+            <div style={{ fontSize: 30, color: '#a6a09b' /* stone-400 */, lineHeight: 1.4 }}>
               {description.length > 120
                 ? `${description.slice(0, 117)}...`
                 : description}
@@ -88,7 +88,7 @@ export default async function OpengraphImage({ params }: ImageProps) {
           display: 'flex',
           justifyContent: 'space-between',
           fontSize: 26,
-          color: '#71717a',
+          color: '#79716b', // stone-500
         }}
         >
           <div>{post.author}</div>

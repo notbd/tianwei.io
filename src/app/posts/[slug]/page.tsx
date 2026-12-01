@@ -129,18 +129,18 @@ export default async function PostPage({ params }: PageProps) {
       )}
 
       {/* header */}
-      <header className="mb-16 border-b border-zinc-200/30 pb-4 dark:border-zinc-800/30">
+      <header className="mb-16 border-b border-stone-200/30 pb-4 dark:border-stone-800/30">
 
         {/* title */}
         <h1 className="text-2xl font-bold">{post.title}</h1>
 
         {/* (optional) description */}
         {post.description !== null && (
-          <p className="mt-2 text-zinc-600 dark:text-zinc-400">{post.description}</p>
+          <p className="mt-2 text-stone-600 dark:text-stone-400">{post.description}</p>
         )}
 
         {/* other attributes */}
-        <div className="mt-2 text-sm text-zinc-500 dark:text-zinc-400">
+        <div className="mt-2 text-sm text-stone-500 dark:text-stone-400">
           <time dateTime={post.createdAt.toISOString()} className="whitespace-nowrap">
             {formatPostDate(post.createdAt)}
           </time>

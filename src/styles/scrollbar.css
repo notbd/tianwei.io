@@ -1,11 +1,11 @@
 /* Thin scrollbars, coloured per theme */
 
 :root {
-  --scrollbar-thumb: rgba(161, 161, 170, 0.5);
+  --scrollbar-thumb: color-mix(in oklab, var(--color-stone-400) 50%, transparent);
 }
 
 .dark {
-  --scrollbar-thumb: rgba(113, 113, 122, 0.5);
+  --scrollbar-thumb: color-mix(in oklab, var(--color-stone-500) 50%, transparent);
 }
 
 * {

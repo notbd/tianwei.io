@@ -19,20 +19,20 @@ export function PostList({ posts }: PostListProps) {
             <article className="flex flex-col gap-1">
 
               {/* row 1: date */}
-              <div className="text-sm text-zinc-500 dark:text-zinc-400">
+              <div className="text-sm text-stone-500 dark:text-stone-400">
                 <time dateTime={post.createdAt.toISOString()}>
                   {formatPostDate(post.createdAt)}
                 </time>
               </div>
 
               {/* row 2: title */}
-              <h2 className="text-xl font-bold text-balance text-zinc-900 transition-[color] duration-200 group-hover:text-teal-700 group-focus-visible:text-teal-700 dark:text-zinc-100 dark:group-hover:text-teal-600 dark:group-focus-visible:text-teal-600">
+              <h2 className="text-xl font-bold text-balance text-stone-900 transition-[color] duration-200 group-hover:text-teal-700 group-focus-visible:text-teal-700 dark:text-stone-100 dark:group-hover:text-teal-600 dark:group-focus-visible:text-teal-600">
                 {post.title}
               </h2>
 
               {/* (optional) row 3: description */}
               {post.description !== null && (
-                <p className="text-base text-zinc-600 dark:text-zinc-400 leading-relaxed">
+                <p className="text-base text-stone-600 dark:text-stone-400 leading-relaxed">
                   {post.description}
                 </p>
               )}
