@@ -8,8 +8,8 @@ export function TextLink({ className, ...props }: ComponentProps<typeof Link>) {
     <Link
       {...props}
       className={cn(
-        'underline decoration-zinc-300 underline-offset-2 hover:text-zinc-700',
-        'dark:decoration-zinc-700 dark:hover:text-zinc-300',
+        'underline decoration-stone-300 underline-offset-2 hover:text-stone-800',
+        'dark:decoration-stone-700 dark:hover:text-stone-100',
         className,
       )}
     />

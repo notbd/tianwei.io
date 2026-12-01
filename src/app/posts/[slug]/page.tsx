@@ -6,6 +6,7 @@ import { cache } from 'react'
 import { twitterAccounts } from '@/app/metadata'
 import { JsonLd } from '@/components/JsonLd'
 import { MdxContent } from '@/components/mdx/MdxContent'
+import { PageHeader } from '@/components/PageHeader'
 import { TextLink } from '@/components/TextLink'
 import { findPost, getDraftPost, getPosts, isNotFoundError } from '@/lib/api'
 import { categoryLabel } from '@/lib/categories'
@@ -128,19 +129,9 @@ export default async function PostPage({ params }: PageProps) {
         </div>
       )}
 
-      {/* header */}
-      <header className="mb-16 border-b border-zinc-200/30 pb-4 dark:border-zinc-800/30">
-
-        {/* title */}
-        <h1 className="text-2xl font-bold">{post.title}</h1>
-
-        {/* (optional) description */}
-        {post.description !== null && (
-          <p className="mt-2 text-zinc-600 dark:text-zinc-400">{post.description}</p>
-        )}
-
-        {/* other attributes */}
-        <div className="mt-2 text-sm text-zinc-500 dark:text-zinc-400">
+      {/* header: title, (optional) description, then the other attributes */}
+      <PageHeader title={post.title} description={post.description ?? undefined} className="mb-16">
+        <div className="mt-2 text-sm text-stone-500 dark:text-stone-400">
           <time dateTime={post.createdAt.toISOString()} className="whitespace-nowrap">
             {formatPostDate(post.createdAt)}
           </time>
@@ -162,7 +153,7 @@ export default async function PostPage({ params }: PageProps) {
             {categoryLabel(post.category)}
           </TextLink>
         </div>
-      </header>
+      </PageHeader>
 
       {/* content */}
       <MdxContent source={post.content} />
