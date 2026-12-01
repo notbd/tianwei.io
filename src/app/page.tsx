@@ -27,7 +27,7 @@ export default function Home() {
       {/* Name */}
       <HomeSection id="name" className="flex flex-row" aria-hidden>
         {/* md: first name */}
-        <HomeSectionHeader className="hidden font-semibold md:block">
+        <HomeSectionHeader className="hidden font-semibold md:block dark:text-stone-200">
           Tianwei
         </HomeSectionHeader>
 
@@ -37,7 +37,7 @@ export default function Home() {
         </HomeSectionBody>
 
         {/* below md: full name */}
-        <HomeSectionBody className="pl-0 font-semibold text-zinc-500 md:hidden dark:text-zinc-200">
+        <HomeSectionBody className="pl-0 font-semibold text-stone-500 md:hidden dark:text-stone-200">
           Tianwei
           <span className="font-bold text-teal-700">
             {' Zhang'}
@@ -55,11 +55,11 @@ export default function Home() {
           <ul>
 
             {/* Five Continents */}
-            <li className="pb-3">
+            <li className="pb-3.5">
               <ExternalLink href="https://fivecontinentsintl.com/">
                 Five Continents
               </ExternalLink>
-              , Business Systems Analyst
+              <Role>Business Systems Analyst</Role>
             </li>
 
           </ul>
@@ -76,11 +76,11 @@ export default function Home() {
           <ul>
 
             {/* Toronto */}
-            <li className="pb-3">
+            <li className="pb-3.5">
               <ExternalLink href="https://www.ece.utoronto.ca/">
                 Toronto
               </ExternalLink>
-              , Computer Engineering
+              <Role>Computer Engineering</Role>
 
               <SubscriptBlock>
                 Master of Engineering, School of Graduate Studies
@@ -88,11 +88,11 @@ export default function Home() {
             </li>
 
             {/* ECE244 */}
-            <li className="pb-3">
+            <li className="pb-3.5">
               <ExternalLink href="https://engineering.calendar.utoronto.ca/course/ece244h1">
                 ECE244
               </ExternalLink>
-              , Graduate Teaching Assistant
+              <Role>Graduate Teaching Assistant</Role>
 
               <SubscriptBlock>
                 Programming Fundamentals, Fall 2022
@@ -100,11 +100,11 @@ export default function Home() {
             </li>
 
             {/* Illinois */}
-            <li className="pb-3">
+            <li className="pb-3.5">
               <ExternalLink href="https://cs.illinois.edu/">
                 Illinois
               </ExternalLink>
-              , Computer Science
+              <Role>Computer Science</Role>
 
               <SubscriptBlock>
                 Bachelor of Science, The Grainger College of Engineering
@@ -125,12 +125,12 @@ export default function Home() {
           <ul>
 
             {/* ikalendar2 */}
-            <li className="pb-3">
+            <li className="pb-3.5">
               <ExternalLink href="https://ikalendar.app">
                 ikalendar2
               </ExternalLink>
               {/* the App Store version, bumped by hand on each release */}
-              <span className="pl-2 text-sm font-normal text-zinc-500 dark:text-zinc-400">
+              <span className="pl-2 text-sm font-normal text-stone-500 dark:text-stone-400">
                 v2.4.0
               </span>
 
@@ -139,8 +139,19 @@ export default function Home() {
               </SubscriptBlock>
             </li>
 
+            {/* skiman */}
+            <li className="pb-3.5">
+              <ExternalLink href="https://github.com/notbd/skiman">
+                skiman
+              </ExternalLink>
+
+              <SubscriptBlock>
+                Rust CLI that manages agent skills and instruction files
+              </SubscriptBlock>
+            </li>
+
             {/* SimpleHaptics */}
-            <li className="pb-3">
+            <li className="pb-3.5">
               <ExternalLink href="https://github.com/notbd/SimpleHaptics">
                 SimpleHaptics
               </ExternalLink>
@@ -178,6 +189,18 @@ export default function Home() {
   )
 }
 
+// The role after a place in Currently and Previously: "Toronto, Computer Engineering"
+// reads as one sentence at every width. The role itself never splits: on a narrow
+// screen a role that does not fit moves to the next line whole, after the comma.
+function Role({ children }: { children: React.ReactNode }) {
+  return (
+    <>
+      {', '}
+      <span className="whitespace-nowrap">{children}</span>
+    </>
+  )
+}
+
 type HomeSectionProps = ComponentProps<'section'> & {
   id: string
   children: React.ReactNode
@@ -211,7 +234,7 @@ function HomeSectionHeader({
     <h2
       {...props}
       className={cn(
-        'text-zinc-500 md:w-32 md:text-right dark:text-zinc-200',
+        'text-stone-500 md:w-32 md:text-right dark:text-stone-400',
         className,
       )}
     >

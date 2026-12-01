@@ -74,7 +74,7 @@ export function RootFooter({
               CC BY-NC-SA 4.0
             </ExternalLink>
 
-            <Subscript className="text-[0.625rem] leading-3.5">
+            <Subscript>
               {' (content)'}
             </Subscript>
 
@@ -84,7 +84,7 @@ export function RootFooter({
               AGPLv3
             </ExternalLink>
 
-            <Subscript className="text-[0.625rem] leading-3.5">
+            <Subscript>
               {' (source code)'}
             </Subscript>
 
@@ -113,7 +113,7 @@ function FooterSegment({
   return (
     <p
       {...props}
-      className={cn('text-sm text-zinc-500 dark:text-zinc-400', className)}
+      className={cn('text-sm text-stone-500 dark:text-stone-400', className)}
     >
       {children}
     </p>
