@@ -55,11 +55,11 @@ export default function Home() {
           <ul>
 
             {/* Five Continents */}
-            <li className="pb-3">
+            <li className="pb-3.5">
               <ExternalLink href="https://fivecontinentsintl.com/">
                 Five Continents
               </ExternalLink>
-              , Business Systems Analyst
+              <Role>Business Systems Analyst</Role>
             </li>
 
           </ul>
@@ -76,11 +76,11 @@ export default function Home() {
           <ul>
 
             {/* Toronto */}
-            <li className="pb-3">
+            <li className="pb-3.5">
               <ExternalLink href="https://www.ece.utoronto.ca/">
                 Toronto
               </ExternalLink>
-              , Computer Engineering
+              <Role>Computer Engineering</Role>
 
               <SubscriptBlock>
                 Master of Engineering, School of Graduate Studies
@@ -88,11 +88,11 @@ export default function Home() {
             </li>
 
             {/* ECE244 */}
-            <li className="pb-3">
+            <li className="pb-3.5">
               <ExternalLink href="https://engineering.calendar.utoronto.ca/course/ece244h1">
                 ECE244
               </ExternalLink>
-              , Graduate Teaching Assistant
+              <Role>Graduate Teaching Assistant</Role>
 
               <SubscriptBlock>
                 Programming Fundamentals, Fall 2022
@@ -100,11 +100,11 @@ export default function Home() {
             </li>
 
             {/* Illinois */}
-            <li className="pb-3">
+            <li className="pb-3.5">
               <ExternalLink href="https://cs.illinois.edu/">
                 Illinois
               </ExternalLink>
-              , Computer Science
+              <Role>Computer Science</Role>
 
               <SubscriptBlock>
                 Bachelor of Science, The Grainger College of Engineering
@@ -125,7 +125,7 @@ export default function Home() {
           <ul>
 
             {/* ikalendar2 */}
-            <li className="pb-3">
+            <li className="pb-3.5">
               <ExternalLink href="https://ikalendar.app">
                 ikalendar2
               </ExternalLink>
@@ -140,7 +140,7 @@ export default function Home() {
             </li>
 
             {/* skiman */}
-            <li className="pb-3">
+            <li className="pb-3.5">
               <ExternalLink href="https://github.com/notbd/skiman">
                 skiman
               </ExternalLink>
@@ -151,7 +151,7 @@ export default function Home() {
             </li>
 
             {/* SimpleHaptics */}
-            <li className="pb-3">
+            <li className="pb-3.5">
               <ExternalLink href="https://github.com/notbd/SimpleHaptics">
                 SimpleHaptics
               </ExternalLink>
@@ -185,6 +185,18 @@ export default function Home() {
           </ExternalLink>
         </HomeSectionBody>
       </HomeSection>
+    </>
+  )
+}
+
+// The role after a place in Currently and Previously: "Toronto, Computer Engineering"
+// reads as one sentence at every width. The role itself never splits: on a narrow
+// screen a role that does not fit moves to the next line whole, after the comma.
+function Role({ children }: { children: React.ReactNode }) {
+  return (
+    <>
+      {', '}
+      <span className="whitespace-nowrap">{children}</span>
     </>
   )
 }
