@@ -56,7 +56,7 @@ export default async function OpengraphImage({ params }: ImageProps) {
               width: 20,
               height: 20,
               borderRadius: 6,
-              backgroundColor: '#0f766e', // teal-700
+              backgroundColor: '#00776e', // teal-700
             }}
           />
           <div style={{ fontSize: 32, color: '#a6a09b' /* stone-400 */ }}>{site.domain}</div>

@@ -26,7 +26,7 @@ export function PostList({ posts }: PostListProps) {
               </div>
 
               {/* row 2: title */}
-              <h2 className="text-xl font-bold text-balance text-stone-900 transition-[color] duration-200 group-hover:text-teal-700 group-focus-visible:text-teal-700 dark:text-stone-100 dark:group-hover:text-teal-600 dark:group-focus-visible:text-teal-600">
+              <h2 className="text-xl font-bold text-balance text-stone-900 transition-[color] duration-200 group-hover:text-teal-700 group-focus-visible:text-teal-700 dark:text-stone-50 dark:group-hover:text-teal-600 dark:group-focus-visible:text-teal-600">
                 {post.title}
               </h2>
 
@@ -38,7 +38,7 @@ export function PostList({ posts }: PostListProps) {
               )}
 
               {/* row 4: click prompt (decorative, kept out of the link's accessible name) */}
-              <div aria-hidden="true" className="text-sm font-medium text-teal-600 dark:text-teal-500 opacity-0 -translate-x-2 transition-[opacity,translate] duration-200 ease-out motion-reduce:transition-none group-hover:opacity-100 group-hover:translate-x-0 group-focus-visible:opacity-100 group-focus-visible:translate-x-0">
+              <div aria-hidden="true" className="text-sm font-medium text-teal-700 dark:text-teal-600 opacity-0 -translate-x-2 transition-[opacity,translate] duration-200 ease-out motion-reduce:transition-none group-hover:opacity-100 group-hover:translate-x-0 group-focus-visible:opacity-100 group-focus-visible:translate-x-0">
                 {'->'}
               </div>
             </article>

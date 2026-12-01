@@ -27,7 +27,7 @@ export default function Home() {
       {/* Name */}
       <HomeSection id="name" className="flex flex-row" aria-hidden>
         {/* md: first name */}
-        <HomeSectionHeader className="hidden font-semibold md:block">
+        <HomeSectionHeader className="hidden font-semibold md:block dark:text-stone-200">
           Tianwei
         </HomeSectionHeader>
 
@@ -234,7 +234,7 @@ function HomeSectionHeader({
     <h2
       {...props}
       className={cn(
-        'text-stone-500 md:w-32 md:text-right dark:text-stone-200',
+        'text-stone-500 md:w-32 md:text-right dark:text-stone-400',
         className,
       )}
     >
